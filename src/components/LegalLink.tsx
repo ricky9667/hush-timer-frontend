@@ -1,11 +1,17 @@
 'use client';
 
 import Link from 'next/link';
+import type { ComponentType, SVGProps } from 'react';
 import { usePathname } from 'next/navigation';
-import { PrivacyPolicyIcon } from '@/components/icons';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 
-export function PrivacyPolicyLink() {
+type LegalLinkProps = {
+  href: string;
+  label: string;
+  Icon: ComponentType<SVGProps<SVGSVGElement>>;
+};
+
+export function LegalLink({ href, label, Icon }: LegalLinkProps) {
   const pathname = usePathname();
 
   return (
@@ -19,17 +25,17 @@ export function PrivacyPolicyLink() {
       <TooltipTrigger
         render={
           <Link
-            href="/privacy-policy"
-            aria-label="Privacy Policy"
-            aria-current={pathname === '/privacy-policy' ? 'page' : undefined}
+            href={href}
+            aria-label={label}
+            aria-current={pathname === href ? 'page' : undefined}
             className="border-border hover:bg-accent focus-visible:ring-ring inline-flex size-10 items-center justify-center rounded-full border transition-[transform,background-color] duration-200 hover:-translate-y-px focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none motion-reduce:transform-none motion-reduce:transition-none"
           />
         }
       >
-        <PrivacyPolicyIcon className="size-[19px]" />
+        <Icon className="size-[19px]" />
       </TooltipTrigger>
       <TooltipContent side="bottom">
-        <p>Privacy Policy</p>
+        <p>{label}</p>
       </TooltipContent>
     </Tooltip>
   );

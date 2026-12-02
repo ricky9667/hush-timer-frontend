@@ -1,4 +1,10 @@
-import { ExternalLink, InternalLink, SupportEmail, type LegalDocument } from './LegalPage';
+import {
+  ExternalLink,
+  InternalLink,
+  SecondaryContacts,
+  SupportEmail,
+  type LegalDocument,
+} from './LegalPage';
 
 export const termsOfUse: LegalDocument = {
   title: 'Terms of Use',
@@ -128,11 +134,23 @@ export const termsOfUse: LegalDocument = {
         <>
           <p>Pro currently includes:</p>
           <ul>
-            <li>more than 50 Solves per Session</li>
-            <li>Multiple Sessions</li>
-            <li>customizable timer stats</li>
-            <li>Time Handicap</li>
-            <li>Session Emoji</li>
+            <li>
+              <strong>Unlimited Solves:</strong> a Session can hold more than 50 Solves.
+            </li>
+            <li>
+              <strong>Multiple Sessions:</strong> create, switch between, edit and reorder Sessions.
+            </li>
+            <li>
+              <strong>Custom Timer Stats:</strong> choose which statistics are shown for each
+              player, and in what order.
+            </li>
+            <li>
+              <strong>Time Handicap:</strong> add a fixed number of seconds to a player's result
+              when scoring a Solve.
+            </li>
+            <li>
+              <strong>Session Emoji:</strong> pick an emoji that identifies a Session.
+            </li>
           </ul>
           {/* LAWYER-CHECK: EU consumer law (Digital Content Directive, Art. 19) limits changing paid digital content mid-term; confirm this clause and the "notified in advance" exception are enforceable. */}
           <p>
@@ -281,6 +299,7 @@ export const termsOfUse: LegalDocument = {
           <p>
             For questions about these terms, email <SupportEmail />.
           </p>
+          <SecondaryContacts />
           <p>
             See also our <InternalLink href="/privacy-policy">Privacy Policy</InternalLink>.
           </p>

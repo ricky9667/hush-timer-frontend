@@ -1,4 +1,4 @@
-import { InternalLink, SupportEmail, type LegalDocument } from './LegalPage';
+import { InternalLink, SecondaryContacts, SupportEmail, type LegalDocument } from './LegalPage';
 
 export const privacyPolicy: LegalDocument = {
   title: 'Privacy Policy',
@@ -394,6 +394,7 @@ export const privacyPolicy: LegalDocument = {
           <p>
             For questions about this policy or your data, email <SupportEmail />.
           </p>
+          <SecondaryContacts />
           <p>
             See also our <InternalLink href="/terms-of-use">Terms of Use</InternalLink>.
           </p>

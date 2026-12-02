@@ -70,6 +70,17 @@ export function SupportEmail() {
   );
 }
 
+export function SecondaryContacts() {
+  return (
+    <p>
+      If you don't hear back by email, you can also reach us on{' '}
+      <ExternalLink href="https://discord.gg/GjfMKprt7q">Discord</ExternalLink> or{' '}
+      <ExternalLink href="https://instagram.com/hush_cubing_apps">Instagram</ExternalLink>. Please
+      don't post personal data in public channels. Send privacy and account requests by email.
+    </p>
+  );
+}
+
 export function ExternalLink({ href, children }: { href: string; children: ReactNode }) {
   return (
     <a href={href} target="_blank" rel="noopener noreferrer" className={linkClassName}>

@@ -4,8 +4,14 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { MouseEvent } from 'react';
 import { usePathname } from 'next/navigation';
-import { PrivacyPolicyLink } from '@/components/PrivacyPolicyLink';
+import { LegalLink } from '@/components/LegalLink';
+import { PrivacyPolicyIcon, TermsOfUseIcon } from '@/components/icons';
 import { ThemeToggle } from '@/components/ThemeToggle';
+
+const legalLinks = [
+  { href: '/privacy-policy', label: 'Privacy Policy', Icon: PrivacyPolicyIcon },
+  { href: '/terms-of-use', label: 'Terms of Use', Icon: TermsOfUseIcon },
+] as const;
 
 export function Navbar() {
   const pathname = usePathname();
@@ -33,7 +39,9 @@ export function Navbar() {
 
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <PrivacyPolicyLink />
+          {legalLinks.map((link) => (
+            <LegalLink key={link.href} {...link} />
+          ))}
         </div>
       </div>
     </header>

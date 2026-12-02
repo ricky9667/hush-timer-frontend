@@ -4,5 +4,6 @@ export { DiscordIcon } from './DiscordIcon';
 export { GooglePlayIcon } from './GooglePlayIcon';
 export { InstagramIcon } from './InstagramIcon';
 export { PrivacyPolicyIcon } from './PrivacyPolicyIcon';
+export { TermsOfUseIcon } from './TermsOfUseIcon';
 export { ThemeDarkIcon } from './ThemeDarkIcon';
 export { ThemeLightIcon } from './ThemeLightIcon';

@@ -154,7 +154,7 @@ export const termsOfUse: LegalDocument = {
           </p>
           <p>
             You can stop using HUSH Timer at any time. You can delete your HUSH Timer Account in the
-            app under Settings → Account.
+            app under Settings → Profile.
           </p>
         </>
       ),

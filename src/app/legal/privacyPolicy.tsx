@@ -6,8 +6,9 @@ export const privacyPolicy: LegalDocument = {
   intro: (
     <>
       <p>
-        This policy explains what data the HUSH Timer app for Android and iOS collects, why, who
-        else handles it, and what you can do about it. "HushTimer" refers to the same service.
+        This policy explains what data the HUSH Timer app for Android and iOS and this website
+        collect, why, who else handles it, and what you can do about it. "HushTimer" refers to the
+        same service.
       </p>
       <p>
         In short: your Sessions and Solves stay on your device. Signing in is optional. We do not
@@ -136,6 +137,18 @@ export const privacyPolicy: LegalDocument = {
       ),
     },
     {
+      id: 'website',
+      heading: 'This website',
+      body: (
+        <p>
+          hushtimer.app is hosted on GitHub Pages and served through Cloudflare. Like any web
+          server, they receive your IP address and browser details when you visit. We do not use
+          analytics or set cookies on this website. The home page loads the Buy Me a Coffee widget,
+          so Buy Me a Coffee also receives your IP address and browser details.
+        </p>
+      ),
+    },
+    {
       id: 'service-providers',
       heading: 'Service providers',
       body: (
@@ -199,7 +212,7 @@ export const privacyPolicy: LegalDocument = {
       body: (
         <>
           <p>
-            You can delete your account in the app under Settings → Account. You must sign in again
+            You can delete your account in the app under Settings → Profile. You must sign in again
             first. Then:
           </p>
           <ul>

@@ -80,3 +80,12 @@ Error Handling: Implement error.tsx at the route level to gracefully handle Ktor
    When navigating to a dynamic route (e.g., /project/123), the Server Component should initiate the fetch to the Ktor API immediately.
 
 Use revalidatePath or revalidateTag within Server Actions when data is mutated to ensure the navigation shows the most up-to-date information from the backend.
+
+### Git and Pull Requests
+
+These rules match the HUSH Timer mobile repository.
+
+- Branch names follow `<convention>/[HUSH-x/]<kebab-description>`, where `<convention>` is a Conventional Commits type and `HUSH-x` is the Linear ticket when there is one. Examples: `feat/HUSH-57/legal-pages`, `chore/setup-ci`. Never work directly on `master`.
+- Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) for every commit, for example `fix(legal): link the Terms of Use`. Use `feat` only for new user-facing behavior.
+- Keep each commit focused on one purpose. Split independent changes into separate commits; keep related code, tests, and documentation together.
+- Open pull requests against `master`, ready for review. CI (`.github/workflows/ci.yml`) runs lint, tests, and the static build on every ready pull request and every push to `master`. Run `bun run lint`, `bun test`, and `bun run build` locally before opening one.
